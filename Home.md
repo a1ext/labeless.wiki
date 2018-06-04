@@ -6,4 +6,5 @@
 ### Features:
 
 * Pause notification broadcasting:
-[[https://github.com/a1ext/labeless/blob/master/docs/labeless_pause_notifications_following.gif|pause_notifications_following]]
+
+<a href="https://github.com/a1ext/labeless/blob/master/docs/labeless_pause_notifications_following.gif" title="To see full-sized image click here and then proceed to Download"><img src="https://github.com/a1ext/labeless/blob/master/docs/labeless_pause_notifications_following.gif"></a>
